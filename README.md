@@ -1,4 +1,8 @@
 # Single server with infinite capacity (M/M/1):(oo/FIFO)
+## Date :18-11-2026
+## Name : Ajairaj J
+## Register Number :212225220004
+
 ## Aim :
 To find (a) average number of materials in the system (b) average number of materials in the conveyor (c) waiting time of each material in the system (d) waiting time of each material in the conveyor, if the arrival  of materials follow poisson process with the mean interval time 12 seconds, serivice time of lathe machine follows exponential distribution with mean serice time 1 second and average service time of robot is 7seconds.
 
@@ -27,5 +31,7 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 
 ## Output :
 
-## Result :
+<img width="967" height="334" alt="image" src="https://github.com/user-attachments/assets/3233ac76-8863-473a-be26-e4a6f2dfbc62" />
 
+## Result :
+ We Successfyl Got the Outpu
